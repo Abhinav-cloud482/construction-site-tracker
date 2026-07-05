@@ -4,8 +4,6 @@ A simple **Python-based Construction Site Management System** that helps track s
 
 This project stores all information locally using a JSON database, making it lightweight and easy to run without external dependencies.
 
----
-
 ## Features
 
 -  Upload and record construction site photos
@@ -19,8 +17,6 @@ This project stores all information locally using a JSON database, making it lig
   - Contractor list
 -  Automatic data storage using JSON
 
----
-
 ## Project Structure
 
 ```
@@ -30,8 +26,6 @@ construction-site-tracker/
 ├── site_data.json       # Local data storage (auto-generated)
 └── README.md
 ```
-
----
 
 ## Getting Started
 
@@ -45,29 +39,25 @@ Check your version:
 python --version
 ```
 
----
-
 ## Installation
 
-Clone the repository:
+Clone the repository :
 
 ```bash
 git clone https://github.com/your-username/construction-site-tracker.git
 ```
 
-Navigate to the project folder:
+Navigate to the project folder :
 
 ```bash
 cd construction-site-tracker
 ```
 
-Run the program:
+Run the program :
 
 ```bash
 python main.py
 ```
-
----
 
 ## Main Menu
 
@@ -82,11 +72,9 @@ CONSTRUCTION TRACKING SYSTEM
 6. Exit
 ```
 
----
-
 ## Dashboard
 
-The dashboard displays:
+The dashboard displays :
 
 - Total Income
 - Total Expenses
@@ -95,11 +83,9 @@ The dashboard displays:
 - Recent Progress Reports
 - Contractor Details
 
----
-
 ## Data Storage
 
-All project information is stored locally in:
+All project information is stored locally in :
 
 ```
 site_data.json
@@ -107,7 +93,7 @@ site_data.json
 
 The application automatically creates this file when it is first run.
 
-Example structure:
+Example structure :
 
 ```json
 {
@@ -118,16 +104,12 @@ Example structure:
 }
 ```
 
----
-
 ## Technologies Used
 
 - Python
 - JSON
 - os module
 - datetime module
-
----
 
 ## Future Improvements
 
@@ -142,11 +124,9 @@ Example structure:
 - Charts for budget analysis
 - Multiple project support
 
----
-
 ## Learning Objectives
 
-This project demonstrates:
+This project demonstrates :
 
 - File handling
 - JSON data management
@@ -155,8 +135,6 @@ This project demonstrates:
 - Modular Python programming
 - Budget calculations
 - Data persistence
-
----
 
 ## Contributing
 
@@ -168,20 +146,12 @@ Contributions are welcome!
 4. Push to your branch
 5. Open a Pull Request
 
----
-
 ## License
 
 This project is licensed under the MIT License.
-
----
 
 ## Author
 
 **Abhinav Dixit**
 
 GitHub: https://github.com/your-username
-
----
-
-⭐ If you found this project useful, consider giving it a star!
